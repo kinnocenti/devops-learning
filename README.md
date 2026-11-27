@@ -2,6 +2,8 @@
 
 Mein persönliches Lernrepository für moderne IT-Infrastruktur, Container- und Cloud-Technologien.
 
+-> Nach einer kleinen Unterbrechung geht es ab dem 01.12.2026 wieder weiter mit dem Projekt.
+
 ## Themen
 
 - Linux und Systemadministration
